@@ -30,76 +30,71 @@
 <body>
 
 <h1>Sabai Thai — Privacy Policy</h1>
-<p class="effective">Effective 24 July 2026</p>
-
-<p>Sabai Thai (“we”, “us”) is a Thai language–learning app. This policy explains
-what we collect, why, and the choices you have. We keep it short and plain.</p>
-
+<p class="effective">Effective 21 October 2026</p>
+<p>Sabai Thai (&quot;we&quot;, &quot;us&quot;) is a Thai language-learning app. This policy explains what we collect, why, and the choices you have. We keep it short and plain.</p>
+<h2>Who is responsible</h2>
+<p>Sabai Thai is run by Robin Volkers, Engelenland 19, 6932 PC Westervoort, the Netherlands. He is the data controller for everything described below, which means he decides what is collected and why. Reach him at <a href="mailto:support@sabai-thai.app">support@sabai-thai.app</a>.</p>
 <h2>Information we collect</h2>
 <ul>
-  <li><strong>Account:</strong> when you sign up, we store your email address and,
-      if you use Google Sign-In, the basic profile Google returns. Authentication
-      is handled by Supabase.</li>
-  <li><strong>Learning data:</strong> your display name, learning goal, lesson
-      progress, XP, streak, and achievements are stored in your account so they
-      sync across devices.</li>
-  <li><strong>Community content:</strong> if you report a question or leave a
-      comment on one, your comment and display name are visible to other
-      learners viewing that question.</li>
-  <li><strong>Notifications:</strong> if you enable reminders, we store a device
-      push token (via Firebase Cloud Messaging) so we can send them. Turning
-      reminders off removes it.</li>
-  <li><strong>On-device only:</strong> your settings (sound, romanization,
-      question types, known words, gems and other in-app items) live on your
-      device and are not uploaded.</li>
-  <li><strong>Microphone:</strong> pronunciation exercises use speech recognition
-      on your device. Audio is processed to score your answer and is not stored
-      or sent to us.</li>
+  <li>Account: when you sign up, we store your email address and, if you use Google or Apple sign-in, the basic profile that provider returns. Apple may give us a private relay email. Authentication is handled by Supabase.</li>
+  <li>Learning data: your display name, learning goal, lesson progress, XP, streak, and achievements are stored in your account so they sync across devices.</li>
+  <li>Notifications: if you enable reminders, we store a device push token (via Firebase Cloud Messaging) so we can send them. Turning reminders off stops us sending to it; the token is deleted when you delete your account.</li>
+  <li>Device preferences such as sound, romanization and exercise settings are stored locally. Your gem balance, owned companions and other wallet items sync with your account through Supabase. Community terms acceptance, including its version and time, is stored on this device for the signed-in account.</li>
 </ul>
-
-<h2>How we use it</h2>
-<p>To run the app: sign you in, save and sync your progress, and send the
-reminders you asked for. We do not sell your personal data or use it for
-advertising.</p>
-
-<h2>Analytics</h2>
-<p>Analytics and crash reporting are off unless you turn them on in Settings. If
-enabled, we may collect anonymous usage and crash data to improve the app. You
-can turn this off at any time.</p>
-
-<h2>Community rules and moderation</h2>
-<p>Comments on question reports are visible to other learners. Harassment, hate
-speech, sexually explicit content, spam and advertising are not allowed. Any
-comment can be reported from the ⋮ menu beside it, and any author can be
-blocked — blocking hides their comments from you immediately. We review
-reported content and remove anything that breaks these rules, and we may
-suspend accounts that repeatedly do.</p>
-
+<h2>Typing, books and partnerships</h2>
+<p>Typing progress, reading positions, bookmarks and saved book words sync with your account. Downloaded chapters are account-bound and expire within seven days or at the earlier known subscription expiry.</p>
+<p>Partner referral codes are recorded once per account. Purchase identifiers, amounts, currencies, refunds, reconciled commissions and payouts are retained separately from usage analytics for accounting. Partner applications contain contact and channel details and are private. Contact <a href="mailto:support@sabai-thai.app">support@sabai-thai.app</a> about access, correction or deletion; required accounting records may outlive a deleted account.</p>
+<h2>Microphone and speech</h2>
+<p>Speaking is scored the same way wherever you do it, in a lesson&#x27;s pronunciation question or in Shadowing.</p>
+<ul>
+  <li>Your take is recorded and sent to our server, which passes it to Google Cloud Speech-to-Text to be written out so it can be scored. We do not keep the recording or the text: the score comes back and the audio is gone.</li>
+  <li>If that is not possible, because you are offline or did not give the microphone permission, the attempt is scored by your phone&#x27;s own speech recognition instead. We never receive that audio. Android may use Google speech servers; iPhone may use Apple speech services. You can refuse the microphone and still use every exercise.</li>
+  <li>A copy of each take stays on your own device, with its score and the time it was recorded, so you can hear yourself improve. It is only sent again if you ask for an ungraded take to be scored, and you can delete any of it from Your takes in Shadowing.</li>
+</ul>
+<h2>How we use it, and on what basis</h2>
+<p>To run the app: sign you in, save and sync your progress, and send the reminders you asked for. We do not sell your personal data or use it for advertising.</p>
+<ul>
+  <li>Your account, progress and purchases: to provide the app you signed up for (performance of a contract).</li>
+  <li>Reminders, analytics, crash reporting and the AI companion: only if you switch them on or use them (consent). You can withdraw at any time in Settings.</li>
+  <li>Daily message counts, abuse limits and moderation: to keep the app working and affordable for everyone (legitimate interests).</li>
+  <li>Reporting a question: if you flag a lesson question, the question, your reason and any comment you type are emailed to the maintainer once a day so it can be fixed. Your name is not attached (legitimate interests).</li>
+</ul>
+<h2>What other people can see</h2>
+<p>Some parts of the app are social, and your display name and level are visible to other learners there: the weekly league table, the friends leaderboard, practice rooms you join, and anything you post in the community. Your email address is never shown. If you would rather not be recognisable, change your display name in Profile.</p>
+<p>If you accept a Buddy Goal with a friend, each of you can see the other&#x27;s practice-day count for that goal, its status and deadline, and optional in-app reminders. Your answers and recordings are not shared. We store participant IDs, qualifying UTC practice dates and reminder times to operate the goal. This uses operational completion records independently of optional analytics. Reminder consent is off by default for each goal and can be changed in Buddy Goal. Either person can leave; blocking or unfriending ends an open goal and removes access to shared history. Goal records are removed when either participant deletes their account.</p>
+<h2>Analytics and crash reporting</h2>
+<p>Crash reports and Share Usage Statistics are separate choices, both off by default in onboarding and Settings. Crash reporting uses Sentry to help fix bugs. Crash reports include the screens you visited and what you tapped shortly before the error, so they are not fully anonymous. You can turn this off at any time.</p>
+<p>Share Usage Statistics enables limited Firebase app events and sends structured lesson, answer-choice, game, shop, companion, navigation, reminder choices, return prompts, app version, and Thai Match events to Supabase under an analytics-specific learner ID. It excludes names, email addresses, typed answers, chat content, recordings, and transcripts. Only the owner can view journeys and reports. Detailed events last 90 days and aggregate daily trends last two years. Turning this off stops collection on this device immediately, resets the local Firebase analytics identifier and requests removal of detailed Supabase history when online. Previously aggregated totals remain. Thai Match personalisation and your local last-lesson recap work without sharing usage statistics. When coordinated reminders are enabled, Supabase also stores scheduled times, local dates and installation ownership to prevent duplicates.</p>
+<p>Feedback you intentionally submit is readable by the owner in a restricted inbox. Verified subscription receipts are recorded separately from client purchase attempts to operate and understand subscriptions.</p>
+<h2>The website</h2>
+<p>Everything above is about the app. The website at sabai-thai.app is separate, and this is what it does. It is hosted on Cloudflare Pages, so Cloudflare receives every request and its IP address in order to serve the page and to block abuse. Visits are counted with Cloudflare Web Analytics, which uses no cookies or local storage for its usage metrics. It records the page you opened, the site you arrived from, your country, browser, operating system and device type, and how fast the page loaded. It does not build a profile of you and it cannot follow you to other sites. We rely on legitimate interest for that, and you can object using the rights below. If you request our free ebook, we use your email to send the requested download link. Separately, you can choose an optional checkbox for beginner Thai tips and occasional Sabai Thai updates. The ebook is available without that choice. For this opt-in we store your email, signup page, date and exact consent wording. We send one reminder after seven days if you opted in and have not accessed the guide. Personal links record a guide-page visit or PDF request to prevent unnecessary reminders; they do not prove that you saved or read the PDF. This uses no tracking cookies or email-open pixels added by Sabai Thai. We use Resend delivery status to avoid reminders after a failed delivery, bounce or complaint. You can unsubscribe without an account using the link in each marketing email. Downloading the app or creating an app account does not subscribe you to marketing emails. Older website newsletter subscriptions are separate and are not automatically enrolled in this ebook reminder. We retain consent evidence and the minimum unsubscribe record needed to honour your choice and demonstrate consent; contact us for access or deletion requests. There are no advertising or social trackers anywhere on the site. Website theme and motion preferences are saved in local storage until you clear site data. Google Fonts receives connection information, including your IP address, when your browser loads our fonts. Our website privacy page also explains the currency and weather tools and their local caches.</p>
+<h2>Optional learning emails</h2>
+<p>Learning emails are off unless you request them and confirm the link sent to your account email address. This choice is separate from app notifications and analytics. Choose app updates, weekly lesson companions and learning reminders independently. We use saved lesson completion and your device UTC offset to match the released weekly lesson and skip completed-lesson reminders. We use your email address to send a welcome message and your selected emails through Resend. Supabase stores your category preferences, the consent wording and timestamps, and delivery records. We do not use tracking pixels or click trackers. Opening a recovery recap in the app records a minimal operational event for that learning lapse. You can unsubscribe using any learning email or in Settings &gt; Notifications &gt; Learning Emails. This does not affect necessary account messages. Confirmation links expire after 24 hours; subscriptions expire after 24 months unless renewed. Delivery records are kept for up to 90 days. Consent evidence is retained while the subscription is active and for up to 24 months after withdrawal. A hashed address is kept after a bounce or complaint to prevent further unwanted delivery. Account deletion removes the linked subscription, consent evidence and queued messages. Contact us about removal of a suppression record or provider-held data.</p>
+<h2>Learning reminders and recovery</h2>
+<p>Completed lessons, reviews, meaningful speaking practice, games and drills update your account learning activity independently of optional usage statistics. Opening the app does not count. Coordinated reminders use a recent completed lesson and up to three learned words with readings and meanings for a recap after three days without learning. Separately confirmed Learning Reminders consent can allow a day-four or day-five email fallback when no learning notification channel is available. Minimal claim, schedule, recap-open, recap-start and completion events last 90 days. Past scheduled dates and essential email receipt identifiers last 30 days. Your current activity, latest genuine lesson, current lapse claim and active installation ownership remain until superseded, released or account deletion, to prevent repeated recovery messages. These operational records do not contain chat messages, recordings, email addresses or push tokens. Account deletion removes the linked records.</p>
+<h2>AI companion</h2>
+<p>When you use Ask or Practice with your companion, what you type and at most the previous six messages in that conversation are sent to OpenAI, together with your selected companion, chapter, relevant vocabulary and practice context, to generate the reply. The Thai in the reply is sent to Google Cloud Text-to-Speech to be voiced. OpenAI does not use API messages for model training by default. We disable saved API responses; OpenAI may retain request data for abuse monitoring, normally for up to 30 days, and temporarily cache prompt data. Your conversation history in the app is kept on your device and goes when you clear it. Ordinary chat transcripts are not stored in Supabase. If you intentionally report an AI reply for safety, the reported prompt and reply are stored for moderation. Do not enter sensitive personal information. We record message counts and token usage to apply limits and monitor costs. Before the first AI message, you must consent in the app; you can withdraw in Settings &gt; AI privacy and memory. Optional learning memory is off by default and requires separate consent. Supported categories are learning goal, explanation style, stated level and explicitly saved learning preferences. Only preferences you preview and save are stored in your account; at most four memories, 160 characters each and 600 characters total, go into a reply request. You can edit or delete one, erase all, or turn memory off at any time. Turning memory off stops it being sent and offers deletion. Memories remain until you delete them, withdraw AI consent or delete your account. We do not automatically extract memories from chat. Sensitive personal information and information about children are prohibited in memory. Withdrawing AI consent erases saved memories and local chat threads. Account deletion removes the consent and memory records.</p>
+<h2>AI-generated content</h2>
+<p>Some of what you see and hear is produced with AI assistance: the course audio, the companion artwork, and some of the written material. All of it is reviewed before it ships. This sits in a privacy policy as a transparency notice under Article 50 of the EU AI Act rather than as a statement about your data, because none of your data is used to make any of it. The same notice is in Settings under Legal, and on the About page at sabai-thai.app.</p>
 <h2>Who we share it with</h2>
-<p>We use trusted providers to operate the app: Supabase (accounts, database),
-Google/Firebase (sign-in and push notifications), and Google Play (distribution
-and, if you rate us, the store review). They process data on our behalf under
-their own policies.</p>
-
+<p>We use trusted providers to operate the app: Supabase (accounts, database), Google/Firebase (sign-in, push notifications and optional usage analytics), OpenAI (AI companion replies), Google Cloud (speech, both reading Thai aloud and writing down your shadowing takes, and translating the destination you type into the taxi card, which we do not store), Sentry (crash reporting, only if you enable it), RevenueCat (subscriptions and purchases), Google Play and Apple App Store (distribution, billing and store reviews), Cloudflare (hosting the website and counting its visits), and three that carry email on our behalf: Resend (reported-question summaries and optional learning emails), Brevo (replies we send you from the support address) and Porkbun (forwarding mail you send to that address). They process data on our behalf under their own policies.</p>
+<h2>Where your data goes</h2>
+<p>Several of those providers are based in the United States, so your data is transferred outside the European Economic Area. Those transfers rely on the European Commission&#x27;s Standard Contractual Clauses or, where the provider is certified, the EU-US Data Privacy Framework.</p>
+<h2>How we protect it</h2>
+<p>Everything travels over an encrypted connection (HTTPS). Your data sits behind row-level security in the database, so an account can only reach its own rows, and the keys that could bypass that never leave our servers or reach the app. Database backups are encrypted. No system is perfect, but we keep the number of places your data goes as small as the app allows.</p>
 <h2>Data retention &amp; deletion</h2>
-<p>We keep your account data until you delete your account. You can delete it any
-time in <strong>Settings → Delete Account</strong>, which permanently removes
-your profile and progress. You can also
-<a href="./delete-account.html">request deletion without the app</a>.
-Device-local data is cleared by uninstalling the app.</p>
-
-<h2>Children</h2>
-<p>Sabai Thai is not directed at children under 13, and we do not knowingly
-collect their data.</p>
-
+<p>We keep your account data until you delete your account. You can delete it any time in Settings → Delete Account, which permanently removes your profile and progress. Device-local data is cleared by uninstalling the app. Encrypted database backups can still hold deleted rows for up to 30 days before they age out. Records of purchases are kept for as long as tax law requires us to keep them.</p>
+<h2>Your rights</h2>
+<p>You can ask us to give you a copy of your data, correct it, delete it, hand it over in a portable format, restrict what we do with it, or object to processing we base on legitimate interests. Where we rely on your consent, you can withdraw it at any time without affecting what came before. Deleting your account does most of this immediately; for anything else, email us and we will answer within one month.</p>
+<p>If you think we have got it wrong, you can complain to your national data protection authority. In the Netherlands that is the Autoriteit Persoonsgegevens (autoriteitpersoonsgegevens.nl).</p>
+<h2>Age</h2>
+<p>Sabai Thai is for people aged 16 and over. We do not aim it at children and we do not knowingly collect their data. Sixteen is the age at which you can agree on your own to the optional parts described above, which is why it is the line we draw. If you believe a child has an account here, email us and we will delete it.</p>
 <h2>Changes</h2>
-<p>We may update this policy; we’ll revise the effective date above when we do.</p>
-
+<p>We may update this policy; we&#x27;ll revise the effective date above when we do.</p>
 <h2>Contact</h2>
-<p>Questions or requests:
-<a href="mailto:SabaiThaiSupport@gmail.com">SabaiThaiSupport@gmail.com</a></p>
+<p>Questions or requests: <a href="mailto:support@sabai-thai.app">support@sabai-thai.app</a></p>
 
-<footer>This page mirrors the policy shown in the app under Settings → Privacy Policy.</footer>
+<footer>This page is generated from the copy shown in the app under Settings → Privacy Policy. Regenerate it with tool/build_legal_html.py rather than editing it here.</footer>
 
 </body>
 </html>
